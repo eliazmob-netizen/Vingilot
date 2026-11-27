@@ -1,0 +1,6 @@
+{
+  "name": "Vingilot 3D",
+  "description": "High-detail interactive 3D model viewer, Live Wallpaper, and textured mesh exporter for Vingilot, the swan-ship of Eärendil from The Silmarillion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
